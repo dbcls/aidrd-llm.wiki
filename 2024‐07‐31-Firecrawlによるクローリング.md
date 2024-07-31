@@ -21,3 +21,7 @@
     * https://docs.firecrawl.dev/advanced-scraping-guide
 * 現時点でOpenAIの埋め込みモデルが使えないため、一旦デフォルトの埋め込みモデルでインデックス作成を行った。
   * http://aidrd.japaneast.cloudapp.azure.com/datasets/db9373fd-7137-41b4-975b-d849b0350d54/documents
+* 追加の実験として、Dify自体はxlsxもインポートできるとのことだったので、Firecrawl越しでも同様にインポートできるか試してみた。
+  * 実験したURL: https://www.hokeniryo.metro.tokyo.lg.jp/kenkou/nanbyo/portal/seido/tourokusyasyou.files/tourokusinki.xlsx
+  * が、どうやらだめらしい（読み込んだ結果が文字化けの嵐）。これなら素直にアップロードした方が良さそう。自動でやりたい場合は、APIか何かでアップロードできるか？（要調査）
+![image](https://github.com/user-attachments/assets/8fe04e66-3616-40fb-86fd-09cfe0a08aab)
