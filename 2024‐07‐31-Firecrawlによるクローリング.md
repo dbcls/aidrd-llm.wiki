@@ -15,4 +15,5 @@
 * ターゲットのURLを`https://www.hokeniryo.metro.tokyo.lg.jp/kenkou/nanbyo/portal/seido/index.html`ではなく、`https://www.hokeniryo.metro.tokyo.lg.jp/kenkou/nanbyo/portal/seido/`のようにすれば良いかもしれないと思い、実行してみる。
 * 今度はうまくいったらしい。
 <img width="682" alt="image" src="https://github.com/user-attachments/assets/45072d11-893a-41c0-924e-329d1cc9924c">
+
 * ただ、取得された対象はHTMLだけであり、PDFなどのHTML以外のファイルは取れていないらしい。これはFirecrawlの仕様？
