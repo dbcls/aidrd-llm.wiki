@@ -17,3 +17,5 @@
 <img width="682" alt="image" src="https://github.com/user-attachments/assets/45072d11-893a-41c0-924e-329d1cc9924c">
 
 * ただ、取得された対象はHTMLだけであり、PDFなどのHTML以外のファイルは取れていないらしい。これはFirecrawlの仕様？
+  * 少なくともscrape（単一URLからの情報取得）であれば実行できるように見える。crawl（サブページも含む自動取得）だと自動的には行えないのかも？
+    * https://docs.firecrawl.dev/advanced-scraping-guide
