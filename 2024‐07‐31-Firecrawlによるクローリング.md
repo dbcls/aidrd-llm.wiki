@@ -19,3 +19,5 @@
 * ただ、取得された対象はHTMLだけであり、PDFなどのHTML以外のファイルは取れていないらしい。これはFirecrawlの仕様？
   * 少なくともscrape（単一URLからの情報取得）であれば実行できるように見える。crawl（サブページも含む自動取得）だと自動的には行えないのかも？
     * https://docs.firecrawl.dev/advanced-scraping-guide
+* 現時点でOpenAIの埋め込みモデルが使えないため、一旦デフォルトの埋め込みモデルでインデックス作成を行った。
+  * http://aidrd.japaneast.cloudapp.azure.com/datasets/db9373fd-7137-41b4-975b-d849b0350d54/documents
