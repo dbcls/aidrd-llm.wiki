@@ -10,3 +10,9 @@
 ![image](https://github.com/user-attachments/assets/b5cf6ea0-2165-4fae-910b-4379969b454b)
 
 * おそらくは、該当するページが厳密な「サブページ」ではないから？
+  * `crawlerOptions.allowBackwardCrawling` というオプションを設定すれば、ページ内リンクを問答無用で辿ってくれそうだが、Difyから実行する場合はそれを指定する方法が無さそう。
+  * 今回はとりあえずDify経由で実行したい（Dify 側に実装済みのFirecrawlの連携機能をそのまま利用したいため）
+* ターゲットのURLを`https://www.hokeniryo.metro.tokyo.lg.jp/kenkou/nanbyo/portal/seido/index.html`ではなく、`https://www.hokeniryo.metro.tokyo.lg.jp/kenkou/nanbyo/portal/seido/`のようにすれば良いかもしれないと思い、実行してみる。
+* 今度はうまくいったらしい。
+<img width="682" alt="image" src="https://github.com/user-attachments/assets/45072d11-893a-41c0-924e-329d1cc9924c">
+* ただ、取得された対象はHTMLだけであり、PDFなどのHTML以外のファイルは取れていないらしい。これはFirecrawlの仕様？
