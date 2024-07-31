@@ -25,3 +25,5 @@
   * 実験したURL: https://www.hokeniryo.metro.tokyo.lg.jp/kenkou/nanbyo/portal/seido/tourokusyasyou.files/tourokusinki.xlsx
   * が、どうやらだめらしい（読み込んだ結果が文字化けの嵐）。これなら素直にアップロードした方が良さそう。自動でやりたい場合は、APIか何かでアップロードできるか？（要調査）
 ![image](https://github.com/user-attachments/assets/8fe04e66-3616-40fb-86fd-09cfe0a08aab)
+* 参考までに、Dify自体の機能でExcelファイルを読み込んだ結果は以下のようなもの。チャンクの取得の仕方などには課題がありそう
+![image](https://github.com/user-attachments/assets/e15d4e4b-5af0-4a4d-b1d0-4e13d1afadee)
