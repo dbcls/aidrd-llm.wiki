@@ -1,8 +1,17 @@
 
 ## Difyの起動とRAGの実行まで
 
-* Difyの起動は、以下の手順に従えば可能（APIキーは起動後に設定できるため、環境変数の設定なども不要）
-  * https://zenn.dev/acntechjp/articles/79e4b4abfb2112
+* Difyの起動は、以下のように行う（前提：Dockerのインストール）
+ * 参考URL: https://zenn.dev/acntechjp/articles/79e4b4abfb2112
+
+```
+git clone https://github.com/langgenius/dify.git # リポジトリのクローン
+cd dify/docker                                   # dockerディレクトリに移動
+cp .env.example .env                             # 環境変数の定義ファイルをテンプレートからコピー
+docker compose up -d                             # コンテナ群の起動
+```
+
+
 
 * 起動後、ブラウザでアクセスするとアカウントの作成とログインを求められるので、ユーザ名とパスワードを入力してログインする。
 ![image](https://github.com/user-attachments/assets/d05ee2a1-880a-463c-b7bc-1668d9a38641)
